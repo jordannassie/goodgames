@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --background: #07080d;
+  --foreground: #f4f6fb;
+  --muted: #9aa3b5;
+  --aurora: #3ee0b2;
+  --line: rgba(255, 255, 255, 0.1);
+}
+
+@theme inline {
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-unbounded), ui-sans-serif, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-aurora: var(--aurora);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100%;
+  overflow-x: clip;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(62, 224, 178, 0.08), transparent 55%),
+    radial-gradient(900px 500px at -10% 20%, rgba(122, 162, 255, 0.08), transparent 50%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: #3ee0b2;
+  color: #06231b;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.045em;
+}
+
+.eyebrow {
+  color: var(--aurora);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.page-enter {
+  animation: page-enter 0.45s ease;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .page-enter {
+    animation: none;
+  }
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #3ee0b2;
+  outline-offset: 2px;
+}
