@@ -54,7 +54,7 @@ const fragmentShader = /* glsl */ `
   }
 `;
 
-export function Planet({ radius = 1.35 }: { radius?: number }) {
+export function Planet({ radius = 1.35, rings = true }: { radius?: number; rings?: boolean }) {
   const material = useRef<ShaderMaterial>(null);
   const group = useRef<import("three").Group>(null);
 
@@ -78,10 +78,12 @@ export function Planet({ radius = 1.35 }: { radius?: number }) {
         <sphereGeometry args={[radius, 48, 48]} />
         <meshBasicMaterial color="#8eecff" transparent opacity={0.14} depthWrite={false} />
       </mesh>
-      <mesh rotation={[1.2, 0.15, 0.35]}>
-        <ringGeometry args={[radius * 1.38, radius * 1.72, 128]} />
-        <meshBasicMaterial color="#e6d3b0" transparent opacity={0.62} side={2} depthWrite={false} />
-      </mesh>
+      {rings ? (
+        <mesh rotation={[1.2, 0.15, 0.35]}>
+          <ringGeometry args={[radius * 1.38, radius * 1.72, 128]} />
+          <meshBasicMaterial color="#e6d3b0" transparent opacity={0.62} side={2} depthWrite={false} />
+        </mesh>
+      ) : null}
     </group>
   );
 }

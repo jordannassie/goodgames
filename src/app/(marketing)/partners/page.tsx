@@ -4,7 +4,7 @@ import { PartnerSection } from "@/components/home/partner-section";
 
 export const metadata: Metadata = {
   title: "Partners",
-  description: "Discover, evaluate, and license Velora software.",
+  description: "Discover, evaluate, and license Only Good Games software.",
 };
 
 export default function PartnersPage({
@@ -13,7 +13,7 @@ export default function PartnersPage({
   searchParams: Promise<{ game?: string }>;
 }) {
   return (
-    <main className="pt-16">
+    <main>
       <Suspense fallback={<PartnerSection />}>
         <PartnersBody searchParams={searchParams} />
       </Suspense>

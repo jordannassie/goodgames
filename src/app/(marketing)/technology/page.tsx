@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function TechnologyPage() {
   return (
-    <main className="pt-16">
+    <main>
       <TechnologySection />
     </main>
   );

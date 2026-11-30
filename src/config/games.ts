@@ -22,13 +22,13 @@ export type GameDefinition = {
 export const games: GameDefinition[] = [
   {
     slug: "rocket",
-    title: "Rocket",
+    title: "LIFTOFF",
     category: "Flight",
     status: "available",
     version: "0.3.0",
-    tagline: "A copper craft, a rising multiplier, and a choice to come home.",
+    tagline: "A cinematic ascent. Launch, watch the multiplier climb, and choose when to return.",
     description:
-      "Rocket follows Lark, an original single-seat craft, as it climbs away from a ringed world. The demonstration lets an evaluator launch with virtual credits, watch the ascent, and return early or ride until the flight ends.",
+      "LIFTOFF follows an original single-seat craft as it climbs away from Earth. The demonstration lets an evaluator launch with virtual credits, watch the ascent, and return early or ride until the flight ends.",
     overview: [
       "A launch commits a virtual stake. The ascent multiplier starts at 1.00× and climbs until the flight reaches its apex.",
       "Returning before the apex locks the displayed multiplier and returns virtual credits to the session balance. Reaching the apex ends the flight.",
@@ -38,10 +38,10 @@ export const games: GameDefinition[] = [
     developmentStatus: "Playable 3D demonstration",
     cover: "/assets/covers/rocket-cover.jpg",
     still: "/assets/screenshots/rocket-still.jpg",
-    accent: "#3ee0c5",
+    accent: "#4cc9ff",
     accentInk: "#06231b",
     instructions: [
-      "Choose a virtual stake and launch Lark.",
+      "Choose a virtual stake and launch.",
       "Press Return to lock the current multiplier.",
       "If the flight reaches its apex first, the stake is not returned.",
     ],
@@ -49,7 +49,7 @@ export const games: GameDefinition[] = [
   },
   {
     slug: "mines",
-    title: "Mines",
+    title: "GEM HUNTER",
     category: "Survey",
     status: "available",
     version: "0.1.0",
@@ -76,7 +76,7 @@ export const games: GameDefinition[] = [
   },
   {
     slug: "nitro",
-    title: "Nitro",
+    title: "NITRO",
     category: "Race",
     status: "available",
     version: "0.1.0",
@@ -103,7 +103,7 @@ export const games: GameDefinition[] = [
   },
   {
     slug: "dice",
-    title: "Dice",
+    title: "DICE",
     category: "Table",
     status: "available",
     version: "0.1.0",
@@ -130,7 +130,7 @@ export const games: GameDefinition[] = [
   },
   {
     slug: "treasure",
-    title: "Treasure",
+    title: "TREASURE ISLAND",
     category: "Expedition",
     status: "available",
     version: "0.1.0",
@@ -157,7 +157,7 @@ export const games: GameDefinition[] = [
   },
   {
     slug: "wheel",
-    title: "Wheel",
+    title: "FORTUNE WHEEL",
     category: "Wheel",
     status: "available",
     version: "0.1.0",
@@ -184,7 +184,7 @@ export const games: GameDefinition[] = [
   },
   {
     slug: "plinko",
-    title: "Plinko",
+    title: "PLINKO",
     category: "Drop",
     status: "available",
     version: "0.1.0",
@@ -211,7 +211,7 @@ export const games: GameDefinition[] = [
   },
   {
     slug: "tower",
-    title: "Tower",
+    title: "SKY TOWER",
     category: "Ascent",
     status: "available",
     version: "0.1.0",
@@ -238,7 +238,7 @@ export const games: GameDefinition[] = [
   },
   {
     slug: "jungle-run",
-    title: "Jungle Run",
+    title: "JUNGLE RUN",
     category: "Runner",
     status: "available",
     version: "0.1.0",
@@ -265,7 +265,7 @@ export const games: GameDefinition[] = [
   },
   {
     slug: "gold-rush",
-    title: "Gold Rush",
+    title: "GOLD RUSH",
     category: "Expedition",
     status: "available",
     version: "0.1.0",

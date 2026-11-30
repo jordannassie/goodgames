@@ -20,6 +20,6 @@ Drop finished files into `public/assets`. Game modules point at stable paths, so
 - **Blender** — cleanup, scale to meters, and export glTF binary.
 - **Mixamo** — bind a humanoid or creature, download the FBX, and re-export a GLB from Blender into `public/assets/characters`.
 
-Rocket reads `/assets/models/rocket/spacecraft.glb`. If the request 404s, the scene keeps the temporary craft. Jungle Run and Gold Rush reserve `/assets/characters/kiri.glb` and `/assets/characters/pell.glb`.
+LIFTOFF reads `/assets/models/rocket/spacecraft.glb` and `/assets/environments/rocket/sky.hdr`. If the model request 404s, the scene keeps an original animated mesh with engine flames. That mesh is a stand-in. The production vehicle still needs a modeled GLB, an environment HDR, and a flame sprite texture. Jungle Run and Gold Rush reserve `/assets/characters/kiri.glb` and `/assets/characters/pell.glb`.
 
 Keep textures at power-of-two sizes where possible, and prefer meshes that stay under a few hundred thousand triangles for phones. The hero canvas is disabled on small screens and when the visitor asks for reduced motion.

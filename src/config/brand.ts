@@ -1,18 +1,17 @@
 /**
- * Temporary brand. Replace these values when the final company name is chosen.
- * Every public surface reads from this file.
+ * Public brand. Every public surface reads from this file.
  */
 export const brand = {
-  name: "Velora",
-  legalName: "Velora Interactive",
-  nameNote: "Velora is a working name until the final brand is selected.",
-  tagline: "The Next Generation of Gaming.",
+  name: "ONLY GOOD GAMES",
+  legalName: "Only Good Games",
+  nameNote: "Original HTML5 games, licensed to operators.",
+  tagline: "Premium games for licensed operators.",
   subhead:
-    "Premium browser-based games. Exceptional experiences. Seamless integration.",
+    "A cinematic catalog of original browser games, built for partners who want software they can evaluate and license.",
   description:
-    "Velora designs original HTML5 games and licenses the software to operators worldwide. Public demonstrations use virtual credits with no monetary value.",
-  email: "partners@velora.example",
-  supportEmail: "support@velora.example",
+    "Only Good Games designs original HTML5 games and licenses the software to operators worldwide. Public demonstrations use virtual credits with no monetary value.",
+  email: "partners@onlygoodgames.example",
+  supportEmail: "support@onlygoodgames.example",
   location: "Distributed studio",
   startingCredits: 1000,
   simulationLabel:
@@ -20,8 +19,9 @@ export const brand = {
 } as const;
 
 export const navigation = [
+  { href: "/#games", label: "Play" },
   { href: "/#games", label: "Games" },
-  { href: "/#technology", label: "Technology" },
-  { href: "/#partners", label: "Partners" },
+  { href: "/technology", label: "Technology" },
+  { href: "/partners", label: "Partners" },
   { href: "/about", label: "About" },
 ] as const;

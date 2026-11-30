@@ -5,7 +5,7 @@ import { games } from "@/config/games";
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-white/10 bg-[#07080d]">
+    <footer className="border-t border-white/10 bg-[#070b18]">
       <div className="mx-auto grid max-w-[1280px] gap-10 px-5 py-16 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div>
           <Logo />

@@ -49,7 +49,7 @@ export function TechnologySection() {
         <div className="mt-12 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
           {items.map((item) => (
             <article key={item.title} className="rounded-[24px] bg-white/[0.03] p-6 ring-1 ring-white/10">
-              <item.icon className="h-5 w-5 text-[#3ee0b2]" aria-hidden />
+              <item.icon className="h-5 w-5 text-[#4cc9ff]" aria-hidden />
               <h3 className="mt-5 text-lg font-semibold">{item.title}</h3>
               <p className="mt-2 text-sm leading-6 text-white/60">{item.copy}</p>
             </article>

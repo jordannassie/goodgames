@@ -1,43 +1,57 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Badge } from "@/components/ui/badge";
+import { Play } from "lucide-react";
 import type { GameDefinition } from "@/config/games";
 
 export function GameCard({ game, priority = false }: { game: GameDefinition; priority?: boolean }) {
+  const available = game.status === "available";
   return (
-    <article className="group relative aspect-[3/4] overflow-hidden rounded-[26px] bg-[#12141c] ring-1 ring-white/10">
-      <Image
-        src={game.cover}
-        alt=""
-        fill
-        priority={priority}
-        sizes="(min-width: 1280px) 18vw, (min-width: 768px) 30vw, 50vw"
-        className="object-cover transition duration-700 group-hover:scale-105"
-      />
-      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/15 to-black/10" />
-      <div className="absolute top-3 left-3">
-        <Badge>
-          <span className="h-1.5 w-1.5 rounded-full bg-[#3ee0b2]" aria-hidden />
-          {game.status === "available" ? "Available" : "Coming soon"}
-        </Badge>
+    <article className="group relative flex flex-col overflow-hidden rounded-2xl bg-[#12182b] ring-1 ring-white/10">
+      <div className="relative aspect-[4/5]">
+        <Image
+          src={game.cover}
+          alt=""
+          fill
+          priority={priority}
+          sizes="(min-width: 1280px) 18vw, (min-width: 1024px) 22vw, (min-width: 640px) 30vw, 46vw"
+          className="object-cover transition duration-700 group-hover:scale-105"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#070b18] via-[#070b18]/10 to-transparent" />
+        <div className="absolute top-2.5 left-2.5">
+          <span
+            className={`inline-flex items-center gap-1 rounded-full px-2 py-1 text-[10px] font-bold tracking-wide uppercase ${
+              available ? "bg-emerald-500 text-white" : "bg-amber-400 text-[#1a1403]"
+            }`}
+          >
+            <span className="h-1.5 w-1.5 rounded-full bg-white" aria-hidden />
+            {available ? "Available" : "Coming soon"}
+          </span>
+        </div>
+        <div className="absolute inset-x-3 bottom-3">
+          <h3 className="font-display text-xl leading-none text-white sm:text-2xl">{game.title}</h3>
+          <p className="mt-1 text-[11px] font-medium text-white/70">{game.category}</p>
+        </div>
       </div>
-      <div className="absolute right-3 bottom-3 left-3">
-        <p className="text-[11px] font-semibold tracking-[0.16em] text-white/70 uppercase">{game.category}</p>
-        <h3 className="font-display mt-1 text-[1.65rem] leading-none">{game.title}</h3>
-        <div className="mt-3 flex gap-2">
+      <div className="flex items-center gap-2 p-2.5">
+        {available ? (
           <Link
             href={`/demo/${game.slug}`}
-            className="inline-flex h-9 items-center rounded-full bg-white px-3 text-xs font-semibold text-black"
+            className="inline-flex h-9 flex-1 items-center justify-center gap-1.5 rounded-full bg-[#f5c518] text-xs font-bold text-[#1a1403] hover:bg-[#ffd84a]"
           >
+            <Play className="h-3.5 w-3.5 fill-current" />
             Play Demo
           </Link>
-          <Link
-            href={`/games/${game.slug}`}
-            className="inline-flex h-9 items-center rounded-full bg-black/40 px-3 text-xs font-medium text-white ring-1 ring-white/20 backdrop-blur"
-          >
-            Details
-          </Link>
-        </div>
+        ) : (
+          <span className="inline-flex h-9 flex-1 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-white/50">
+            Coming Soon
+          </span>
+        )}
+        <Link
+          href={`/games/${game.slug}`}
+          className="inline-flex h-9 items-center rounded-full px-3 text-xs font-semibold text-white/80 ring-1 ring-white/15 hover:bg-white/6"
+        >
+          Details
+        </Link>
       </div>
     </article>
   );

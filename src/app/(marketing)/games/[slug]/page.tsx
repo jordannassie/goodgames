@@ -28,7 +28,7 @@ export async function generateMetadata({
 
 export default function GamePage({ params }: { params: Promise<{ slug: string }> }) {
   return (
-    <Suspense fallback={<main className="min-h-screen bg-[#07080d]" />}>
+    <Suspense fallback={<main className="min-h-screen bg-[#070b18]" />}>
       <GameRoute params={params} />
     </Suspense>
   );
@@ -40,9 +40,9 @@ async function GameRoute({ params }: { params: Promise<{ slug: string }> }) {
   if (!game) notFound();
 
   return (
-    <main className="mx-auto max-w-[1280px] px-5 pt-28 pb-24 lg:px-8">
-      <div className="grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-        <div className="relative aspect-[3/4] overflow-hidden rounded-[32px] bg-black ring-1 ring-white/10">
+    <main className="mx-auto max-w-[1280px] px-5 pt-8 pb-24 lg:px-8">
+      <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+        <div className="relative aspect-video overflow-hidden rounded-[28px] bg-black ring-1 ring-white/10">
           <Image
             src={game.cover}
             alt={`${game.title} cover art`}

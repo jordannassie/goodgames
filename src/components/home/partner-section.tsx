@@ -26,12 +26,12 @@ export function PartnerSection({ presetGame = "" }: { presetGame?: string }) {
           <p className="eyebrow">Partners</p>
           <h2 className="font-display mt-3 text-4xl leading-[0.95] md:text-6xl">License the software. Keep your own brand.</h2>
           <p className="mt-5 max-w-md text-sm leading-7 text-white/65">
-            Velora is a software studio. We do not operate a casino, hold player funds, or settle wagers. Operators discover a title, evaluate the demonstration, and license it for their own product.
+            Only Good Games is a software studio. We do not operate a casino, hold player funds, or settle wagers. Operators discover a title, evaluate the demonstration, and license it for their own product.
           </p>
           <ol className="mt-10 space-y-6">
             {steps.map((step) => (
               <li key={step.number} className="grid grid-cols-[auto_1fr] gap-4">
-                <span className="font-display text-sm text-[#3ee0b2]">{step.number}</span>
+                <span className="font-display text-sm text-[#f5c518]">{step.number}</span>
                 <div>
                   <p className="font-semibold">{step.title}</p>
                   <p className="mt-1 text-sm leading-6 text-white/60">{step.copy}</p>

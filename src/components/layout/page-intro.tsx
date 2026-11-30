@@ -11,7 +11,7 @@ export function PageIntro({
   children: React.ReactNode;
 }) {
   return (
-    <section className="mx-auto max-w-[860px] px-5 pt-32 pb-6 lg:px-8">
+    <section className="mx-auto max-w-[860px] px-5 pt-10 pb-6 lg:px-8">
       <p className="eyebrow">{eyebrow}</p>
       <h1 className="font-display mt-4 text-5xl leading-[0.95] md:text-6xl">{title}</h1>
       <div className="mt-5 max-w-2xl text-base leading-7 text-white/65">{children}</div>

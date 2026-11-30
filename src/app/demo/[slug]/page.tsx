@@ -20,7 +20,7 @@ export async function generateMetadata({
 
 export default function DemoPage({ params }: { params: Promise<{ slug: string }> }) {
   return (
-    <Suspense fallback={<div className="fixed inset-0 bg-[#07080d]" />}>
+    <Suspense fallback={<div className="fixed inset-0 bg-[#070b18]" />}>
       <DemoRoute params={params} />
     </Suspense>
   );

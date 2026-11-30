@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { GameMark } from "@/components/brand/game-mark";
 import { brand } from "@/config/brand";
 import { getGame } from "@/config/games";
 import { formatCredits } from "@/shared/accessibility";
@@ -99,9 +100,9 @@ function DemoShell({ slug }: { slug: string }) {
   return (
     <div
       ref={rootRef}
-      className={`fixed inset-0 z-50 flex flex-col bg-[#07080d] text-white ${largeText ? "text-lg" : ""}`}
+      className={`fixed inset-0 z-50 flex flex-col bg-[#070b18] text-white ${largeText ? "text-lg" : ""}`}
     >
-      <header className="flex h-14 shrink-0 items-center gap-2 border-b border-white/10 px-3 md:gap-3 md:px-4">
+      <header className="flex h-14 shrink-0 items-center gap-2 border-b border-white/10 bg-[#080d1c] px-3 md:gap-3 md:px-4">
         <Link
           href={`/games/${game.slug}`}
           className="inline-flex h-9 items-center gap-1.5 rounded-full px-2 text-sm text-white/80 hover:bg-white/6 hover:text-white"
@@ -109,10 +110,11 @@ function DemoShell({ slug }: { slug: string }) {
           <ArrowLeft className="h-4 w-4" />
           <span className="hidden sm:inline">Exit</span>
         </Link>
+        <GameMark slug={game.slug} className="text-[#f5c518]" />
         <div className="min-w-0">
-          <p className="truncate font-display text-sm">{game.title}</p>
+          <p className="truncate font-display text-sm tracking-wide">{game.title}</p>
         </div>
-        <span className="rounded-full bg-amber-300/15 px-2 py-1 text-[10px] font-semibold tracking-[0.16em] text-amber-100 uppercase">
+        <span className="rounded-full bg-[#8b5cf6]/20 px-2 py-1 text-[10px] font-semibold tracking-[0.16em] text-[#ddd6fe] uppercase">
           Simulation
         </span>
         <p className="ml-auto hidden tabular-nums text-sm text-white/80 sm:block" aria-live="polite">
@@ -241,12 +243,12 @@ function DemoShell({ slug }: { slug: string }) {
 
 function LoadingPoster({ title, cover }: { title: string; cover: string }) {
   return (
-    <div className="absolute inset-0 z-20 flex items-center justify-center bg-[#07080d]">
+    <div className="absolute inset-0 z-20 flex items-center justify-center bg-[#070b18]">
       <div
         className="absolute inset-0 opacity-40"
         style={{ backgroundImage: `url(${cover})`, backgroundSize: "cover", backgroundPosition: "center" }}
       />
-      <div className="absolute inset-0 bg-[#07080d]/70" />
+      <div className="absolute inset-0 bg-[#070b18]/75" />
       <div className="relative text-center">
         <p className="eyebrow">Loading simulation</p>
         <p className="font-display mt-3 text-4xl">{title}</p>

@@ -4,11 +4,11 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3ee0b2] disabled:pointer-events-none disabled:opacity-45",
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4cc9ff] disabled:pointer-events-none disabled:opacity-45",
   {
     variants: {
       variant: {
-        primary: "bg-[#3ee0b2] text-[#06231b] hover:bg-[#6af0c8]",
+        primary: "bg-[#f5c518] text-[#1a1403] hover:bg-[#ffd84a]",
         secondary:
           "bg-white/8 text-white ring-1 ring-white/15 hover:bg-white/12",
         ghost: "text-white/80 hover:bg-white/6 hover:text-white",

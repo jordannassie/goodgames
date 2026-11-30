@@ -1,6 +1,6 @@
-# Velora
+# ONLY GOOD GAMES
 
-Velora is a working name for a browser-game software studio. The studio licenses original HTML5 titles to operators. It does not operate a casino, accept wagers, or move player funds.
+Only Good Games is a browser-game software studio. The studio licenses original HTML5 titles to operators. It does not operate a casino, accept wagers, or move player funds.
 
 Public demonstrations use virtual credits. Those credits have no monetary value.
 

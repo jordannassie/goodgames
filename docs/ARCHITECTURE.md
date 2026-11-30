@@ -1,6 +1,6 @@
 # Architecture
 
-Velora is one Next.js application. Operators are tenants. Games are modules. Demonstrations run in the browser.
+Only Good Games is one Next.js application. Operators are tenants. Games are modules. Demonstrations run in the browser.
 
 ## Request flow
 
@@ -32,7 +32,7 @@ Each title under `src/games/<slug>` owns its configuration, demonstration compon
 | `performance` | Frame-rate sample |
 | `demo-server` | Contract for a future Node process |
 
-`src/games/registry.ts` lazy-loads a demonstration so the homepage does not download Pixi or Three until a demo opens. Rocket is the exception on the homepage: its hero scene is a separate, lighter canvas.
+`src/games/registry.ts` lazy-loads a demonstration so the homepage does not download Pixi or Three until a demo opens.
 
 ## Credits
 
@@ -60,7 +60,7 @@ The anon key can insert a new inquiry and read published games. It cannot read o
 
 ## Assets
 
-Production art is swapped by dropping files into `public/assets` at the paths in each game's `config.ts` and in `src/shared/asset-loading`. Rocket renders a GLB from `/assets/models/rocket/spacecraft.glb` when that file exists. Until then it draws a clearly temporary craft in front of the shared planet shader. Cover art and screenshots are original generated images.
+Production art is swapped by dropping files into `public/assets` at the paths in each game's `config.ts` and in `src/shared/asset-loading`. LIFTOFF renders a GLB from `/assets/models/rocket/spacecraft.glb` when that file exists. Until that model, environment HDR, and flame texture are supplied, the demonstration draws an original animated rocket mesh, Earth, clouds, and engine flames in React Three Fiber. Cover art is original generated imagery. It is not a substitute for the production model.
 
 ## Deployment
 

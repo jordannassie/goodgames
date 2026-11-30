@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Outfit, Unbounded } from "next/font/google";
+import { Outfit, Russo_One } from "next/font/google";
 import { brand } from "@/config/brand";
 import "./globals.css";
 
@@ -8,9 +8,10 @@ const outfit = Outfit({
   variable: "--font-outfit",
 });
 
-const unbounded = Unbounded({
+const russo = Russo_One({
+  weight: "400",
   subsets: ["latin"],
-  variable: "--font-unbounded",
+  variable: "--font-russo",
 });
 
 export const metadata: Metadata = {
@@ -23,14 +24,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${brand.name} — ${brand.tagline}`,
     description: brand.subhead,
-    images: ["/assets/covers/hero-rocket.jpg"],
+    images: ["/assets/covers/hero-liftoff.jpg"],
   },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${outfit.variable} ${unbounded.variable} h-full antialiased`} data-scroll-behavior="smooth">
-      <body className="min-h-full bg-[#07080d] text-[#f4f6fb]">{children}</body>
+    <html lang="en" className={`${outfit.variable} ${russo.variable} h-full antialiased`} data-scroll-behavior="smooth">
+      <body className="min-h-full bg-[#070b18] text-[#f4f7fb]">{children}</body>
     </html>
   );
 }

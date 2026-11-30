@@ -25,10 +25,10 @@ export function Playfield({
         ) : (
           <div className="absolute inset-0 bg-[#090b12]" />
         )}
-        <div className="absolute inset-0 bg-[#07080d]/55" />
+        <div className="absolute inset-0 bg-[#070b18]/45" />
         <div className="absolute inset-0">{visual}</div>
       </div>
-      <aside className="flex w-full shrink-0 flex-col gap-4 border-t border-white/10 bg-[#0c0f16] p-4 lg:w-[320px] lg:border-t-0 lg:border-l lg:p-5">
+      <aside className="flex w-full shrink-0 flex-col gap-4 border-t border-white/10 bg-[#0c1224] p-4 lg:w-[320px] lg:border-t-0 lg:border-l lg:p-5">
         {aside}
         <p className="text-[11px] leading-5 text-white/45">{brand.simulationLabel}</p>
       </aside>
@@ -58,7 +58,7 @@ export function StakePanel({
   const ready = !busy && !disabled && !session.busy && stake <= session.balance;
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-4 border-t-2 pt-1" style={{ borderColor: accent }}>
       <div>
         <p className="text-[11px] font-semibold tracking-[0.18em] text-white/45 uppercase">Virtual balance</p>
         <p className="mt-1 font-display text-3xl tabular-nums" aria-live="polite">
@@ -74,7 +74,7 @@ export function StakePanel({
               type="button"
               onClick={() => setStake(amount)}
               className={`h-10 rounded-xl text-sm tabular-nums ${
-                stake === amount ? "bg-white text-black" : "bg-white/6 text-white ring-1 ring-white/10"
+                stake === amount ? "bg-[#4cc9ff] font-semibold text-[#041018]" : "bg-white/6 text-white ring-1 ring-white/10"
               }`}
               aria-pressed={stake === amount}
             >
@@ -88,8 +88,7 @@ export function StakePanel({
         type="button"
         disabled={!ready}
         onClick={() => onPlay(stake)}
-        className="h-12 rounded-full text-sm font-semibold disabled:opacity-40"
-        style={{ background: accent, color: "#07120e" }}
+        className="h-12 rounded-full bg-[#f5c518] text-sm font-bold text-[#1a1403] disabled:opacity-40"
       >
         {playLabel}
       </button>
